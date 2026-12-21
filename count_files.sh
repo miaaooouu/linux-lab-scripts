@@ -8,6 +8,7 @@ RECURSIVE=0
 SHOW_SIZE=0
 
 usage() {
+    echo "count_files.sh версія 1.1"
     echo "Використання: $0 [-d директорія] [-e розширення] [-r] [-s]"
     echo "  -d  директорія (за замовчуванням /etc)"
     echo "  -e  розширення, наприклад conf"
