@@ -1,0 +1,33 @@
+.TH COUNT_FILES 1 "December 2026" "count-files 2.0" "User Commands"
+.SH NAME
+count_files \- count regular files in a directory
+.SH SYNOPSIS
+.B count_files
+[\fB\-d\fR \fIDIR\fR] [\fB\-e\fR \fIEXT\fR] [\fB\-r\fR] [\fB\-s\fR] [\fB\-v\fR] [\fB\-h\fR]
+.SH DESCRIPTION
+Counts regular files in a directory. Directories and symbolic links are not counted.
+.SH OPTIONS
+.TP
+.BR \-d " " \fIDIR\fR
+Directory to analyze (default: /etc).
+.TP
+.BR \-e " " \fIEXT\fR
+Count only files with this extension, for example conf.
+.TP
+.B \-r
+Search recursively in all subdirectories.
+.TP
+.B \-s
+Show total size of the found files.
+.TP
+.B \-v
+Show program version.
+.TP
+.B \-h
+Show help.
+.SH FILES
+.TP
+.I /etc/count_files.conf
+Optional configuration file.
+.SH AUTHOR
+Maniako Valeria  <maniakovalery@gmail.com>
